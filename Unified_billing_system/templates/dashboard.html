@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UBS | Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body class="ubs-dashboard">
+
+    <!-- Existing header retained without changing its style -->
+    <header>
+        <img src="logo.png" class="logo" alt="UBS Logo">
+        <h1>UNIFIED BILLING SYSTEM</h1>
+        <p>Administration Portal</p>
+    </header>
+
+    <!-- Existing navigation is replaced by the shared menu in backend/menu.py -->
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="create_user.html">Create User</a>
+        <a href="assign_role.html">Assign Roles</a>
+        <a href="sprint2.html">Customer Management</a>
+        <a href="logout.html">Logout</a>
+    </nav>
+
+    <main class="dashboard-content">
+        <section class="welcome-panel">
+            <div>
+                <p class="eyebrow">ADMINISTRATION OVERVIEW</p>
+                <h2>Welcome, Administrator</h2>
+                <p>Manage customers, users, roles, subscriptions and pricing from one workspace.</p>
+            </div>
+            <a class="primary-action" href="create_customer.html">+ Add Customer</a>
+        </section>
+
+        <section class="section-block">
+            <div class="section-heading">
+                <div><p class="eyebrow">ADMINISTRATION</p><h2>Management Modules</h2></div>
+                <p class="section-note">Select a module to manage its records and settings.</p>
+            </div>
+
+            <div class="module-grid">
+                <article class="module-card">
+                    <div class="module-symbol customer-symbol">♙</div>
+                    <h3>Customer Management</h3>
+                    <p>Create, search, update and manage customer accounts and their status.</p>
+                    <div class="module-links">
+                        <a href="create_customer.html">Add Customer</a>
+                        <a href="search_customer.html">Search</a>
+                        <a href="update_customer.html">Update</a>
+                        <a href="deactivate_customer.html">Customer Status</a>
+                    </div>
+                </article>
+
+                <article class="module-card">
+                    <div class="module-symbol access-symbol">♧</div>
+                    <h3>Users, Roles &amp; Permissions</h3>
+                    <p>Create user accounts and assign roles to control access to system features.</p>
+                    <div class="module-links">
+                        <a href="create_user.html">Create User</a>
+                        <a href="assign_role.html">Assign Roles</a>
+                    </div>
+                </article>
+
+                <article class="module-card">
+                    <div class="module-symbol subscription-symbol">▣</div>
+                    <h3>Subscription Management</h3>
+                    <p>Open the subscription module to manage customer subscription information.</p>
+                    <div class="module-links">
+                        <a href="subscription/subscription.html">Manage Subscriptions</a>
+                    </div>
+                </article>
+
+                <article class="module-card">
+                    <div class="module-symbol pricing-symbol">◇</div>
+                    <h3>Pricing Management</h3>
+                    <p>Access the pricing module and its available pricing management workflow.</p>
+                    <div class="module-links">
+                        <a href="pricing/invoice.html">Manage Pricing</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section-block billing-section">
+            <div class="section-heading">
+                <div><p class="eyebrow">BILLING WORKSPACE</p><h2>Usage, Invoices &amp; Payments</h2></div>
+                <p class="section-note">Quick access to billing operations.</p>
+            </div>
+            <div class="operation-grid">
+                <a class="operation-card" href="usage_entry/user.management.html"><span class="operation-icon">＋</span><span><strong>Enter Usage</strong><small>Record customer usage</small></span><span class="arrow">›</span></a>
+                <a class="operation-card" href="usage_history/usage_management.html"><span class="operation-icon">◷</span><span><strong>Usage History</strong><small>Review usage records</small></span><span class="arrow">›</span></a>
+                <a class="operation-card" href="usage_charges/index.html"><span class="operation-icon">₹</span><span><strong>Usage Charges</strong><small>Review calculated charges</small></span><span class="arrow">›</span></a>
+                <a class="operation-card" href="uc16/"><span class="operation-icon">▤</span><span><strong>Generate Invoice</strong><small>Create customer invoices</small></span><span class="arrow">›</span></a>
+                <a class="operation-card" href="uc17/"><span class="operation-icon">∑</span><span><strong>Invoice Totals</strong><small>Review invoice totals</small></span><span class="arrow">›</span></a>
+                <a class="operation-card" href="uc20/"><span class="operation-icon">▧</span><span><strong>Invoice History</strong><small>Browse invoice records</small></span><span class="arrow">›</span></a>
+                <a class="operation-card" href="uc21/"><span class="operation-icon">₹</span><span><strong>Payments</strong><small>Open payment workflow</small></span><span class="arrow">›</span></a>
+                <a class="operation-card" href="uc22/"><span class="operation-icon">✓</span><span><strong>Payment Status</strong><small>Check payment status</small></span><span class="arrow">›</span></a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Existing footer retained without changing its style -->
+    <footer>
+        Unified Billing System | Administration Portal
+    </footer>
+
+</body>
+</html>

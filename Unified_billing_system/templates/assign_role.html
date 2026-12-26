@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UBS | Roles and Permissions</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+
+    <header>
+        <img src="logo.png" class="logo" alt="UBS Logo">
+        <h1>UNIFIED BILLING SYSTEM</h1>
+    </header>
+
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="create_user.html">Create User</a>
+        <a href="assign_role.html">Assign Roles</a>
+        <a href="logout.html">Logout</a>
+    </nav>
+
+    <div class="container">
+
+        <h2>Assign Roles and Permissions</h2>
+
+        <form action="role_success.html" method="get">
+
+            <label for="user">Select User:</label>
+
+            <select id="user" required>
+                <option value="">Select User</option>
+                <option value="UBS001">UBS001 - Ravi</option>
+                <option value="UBS002">UBS002 - Priya</option>
+                <option value="UBS003">UBS003 - Kiran</option>
+            </select>
+
+            <label for="role">Select Role:</label>
+
+            <select id="role" required>
+                <option value="">Select Role</option>
+                <option value="admin">Administrator</option>
+                <option value="manager">Manager</option>
+                <option value="sales">Sales Executive</option>
+                <option value="employee">Employee</option>
+            </select>
+
+            <h3>User Management Permissions</h3>
+
+            <label class="permission">
+                <input type="checkbox" name="permissions"
+                       value="view_users">
+                View Users
+            </label>
+
+            <label class="permission">
+                <input type="checkbox" name="permissions"
+                       value="create_users">
+                Create Users
+            </label>
+
+            <label class="permission">
+                <input type="checkbox" name="permissions"
+                       value="update_users">
+                Update Users
+            </label>
+
+            <label class="permission">
+                <input type="checkbox" name="permissions"
+                       value="deactivate_users">
+                Deactivate Users
+            </label>
+
+            <h3>Billing Permissions</h3>
+
+            <label class="permission">
+                <input type="checkbox" name="permissions"
+                       value="view_bills">
+                View Bills
+            </label>
+
+            <label class="permission">
+                <input type="checkbox" name="permissions"
+                       value="create_bills">
+                Create Bills
+            </label>
+
+            <label class="permission">
+                <input type="checkbox" name="permissions"
+                       value="manage_payments">
+                Manage Payments
+            </label>
+
+            <label class="permission">
+                <input type="checkbox" name="permissions"
+                       value="view_reports">
+                View Reports
+            </label>
+
+            <br>
+
+            <button type="submit">
+                Save Role and Permissions
+            </button>
+
+            <a href="dashboard.html" class="btn secondary">
+                Cancel
+            </a>
+
+        </form>
+
+    </div>
+
+    <footer>
+        Unified Billing System | Administration Portal
+    </footer>
+
+</body>
+</html>

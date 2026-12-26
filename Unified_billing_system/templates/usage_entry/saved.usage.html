@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UBS | Saved Usage</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="javascript.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <img src="logo.png" class="logo" alt="UBS Logo">
+        <h1>UNIFIED BILLING SYSTEM</h1>
+        <p>Administration Portal</p>
+    </header>
+
+    <nav>
+        <a href="../dashboard.html">Dashboard</a>
+        <a href="../sprint2.html">Customer Management</a>
+        <a href="user.management.html">Enter Usage</a>
+        <a href="saved.usage.html">Saved Usage</a>
+        <a href="../logout.html">Logout</a>
+    </nav>
+
+    <main class="cm">
+        <h2>Saved Usage</h2>
+        <p class="muted">View saved customer usage details.</p>
+
+        <section class="panel">
+            <div class="fields">
+                <label>Customer
+                    <select id="customer">
+                        <option value="">All Customers</option>
+                    </select>
+                </label>
+                <label>Product
+                    <select id="ProductFilter" onchange="FilterProduct()">
+                        <option value="">All Products</option>
+                        <option value="tv">TV</option>
+                        <option value="laptop">Laptop</option>
+                        <option value="phone">Phone</option>
+                    </select>
+                </label>
+            </div>
+        </section>
+
+        <section class="panel">
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>S.No</th>
+                            <th>Usage ID</th>
+                            <th>Customer</th>
+                            <th>Product</th>
+                            <th>Quantity</th>
+                            <th>From Date</th>
+                            <th>To Date</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="usagetable"></tbody>
+                </table>
+            </div>
+        </section>
+
+        <div class="actions">
+            <a class="btn secondary" href="user.management.html">Back to Enter Usage</a>
+        </div>
+    </main>
+
+    <footer>
+        Unified Billing System | Administration Portal
+    </footer>
+
+</body>
+</html>

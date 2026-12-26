@@ -1,0 +1,44 @@
+/* Page-specific styles. Header, footer and theme come from ../style.css */
+
+.charge {
+    max-width: 640px;
+}
+
+#customerMessage {
+    margin: -10px 0 14px;
+    font-size: 13px;
+}
+
+.numbers {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 20px;
+}
+
+#result {
+    margin-top: 12px;
+    padding: 16px 10px;
+    border-radius: 6px;
+    text-align: center;
+    color: #52647b;
+    background: #edf2f8;
+    overflow-wrap: anywhere;
+}
+
+#result.success {
+    background: #e1f7ee;
+    color: #167344;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+#result.error {
+    background: #fff0ed;
+    color: #b42318;
+}
+
+@media (max-width: 400px) {
+    .numbers {
+        grid-template-columns: 1fr;
+    }
+}

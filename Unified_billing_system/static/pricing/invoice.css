@@ -1,0 +1,271 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f6fb;
+    color: #333;
+}
+
+header {
+    background: #142b50;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.logo {
+    width: 180px;
+    height: 80px;
+    object-fit: contain;
+}
+
+header h1 {
+    font-size: 28px;
+    margin: 10px 0;
+}
+
+header p {
+    margin: 16px 0;
+}
+
+nav {
+    background: #203d65;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+    margin: 5px 15px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.page-title {
+    margin-bottom: 25px;
+}
+
+.page-title h2 {
+    margin-bottom: 8px;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.stat-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.stat-card h3 {
+    color: #555;
+    margin-bottom: 12px;
+}
+
+.stat-card p {
+    font-size: 28px;
+    font-weight: bold;
+    color: #263b80;
+}
+
+.form-section,
+.table-section,
+.history-section {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #263b80;
+}
+
+#pricingForm {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input,
+select {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    width: 100%;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #263b80;
+}
+
+button {
+    background: #263b80;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+.cancel-btn {
+    background: #777;
+}
+
+.table-section > input {
+    margin-bottom: 20px;
+    max-width: 350px;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 750px;
+}
+
+th,
+td {
+    padding: 14px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background: #263b80;
+    color: white;
+}
+
+tr:hover {
+    background: #f5f7fc;
+}
+
+.status {
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+.Approved {
+    background: #d4edda;
+    color: #155724;
+}
+
+.Pending {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.edit-btn,
+.delete-btn,
+.approve-btn {
+    padding: 5px 10px;
+    font-size: 12px;
+    border-radius: 4px;
+}
+
+.edit-btn {
+    background: #e5a323;
+    margin: 3px;
+}
+
+.delete-btn {
+    background: #dc3545;
+    margin: 3px;
+}
+
+.approve-btn {
+    background: #198754;
+    margin: 3px;
+}
+
+.history-section ul {
+    padding-left: 20px;
+}
+
+.history-section li {
+    margin: 12px 0;
+    line-height: 1.5;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+footer {
+    background: #142b50;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+    margin-top: 30px;
+}
+
+.empty-message {
+    text-align: center;
+    padding: 20px;
+    color: #777;
+}
+
+@media (max-width: 700px) {
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    #pricingForm {
+        grid-template-columns: 1fr;
+    }
+
+    .container {
+        width: 95%;
+    }
+
+    .form-section,
+    .table-section,
+    .history-section {
+        padding: 16px;
+    }
+}

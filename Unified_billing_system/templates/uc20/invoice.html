@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UBS - Invoice Management</title>
+    <link rel="stylesheet" href="{{url_for('static',filename='invoice.css')}}">
+    <link rel="stylesheet" href="{{url_for('static',filename='header.css')}}">
+    <script src="{{url_for('static',filename='invoice.js')}}" defer></script>
+</head>
+<body>
+
+<header class="main-header">
+    <img src="{{ url_for('static', filename='logo.png') }}" class="logo" alt="UBS Logo">
+    <h1>UNIFIED BILLING SYSTEM</h1>
+    <p>Administration Portal</p>
+</header>
+
+<main class="container">
+
+    <section>
+        <h2>Invoice History</h2>
+
+        <div class="summary">
+            <div class="summary-card">
+                <p>Total Invoices</p>
+                <h2 id="totalInvoices">0</h2>
+            </div>
+
+            <div class="summary-card">
+                <p>Total Invoice Value<br>(excluding cancelled)</p>
+                <h2 id="totalValue">₹0</h2>
+            </div>
+        </div>
+    </section> 
+
+    <section class="filters">
+
+        <label for="customer">Select Customer</label>
+        <select id="customer">
+            <option value="">Select Customer</option>
+        </select>
+
+        <div id="customerDetails" class="customer-details hidden">
+            <h3>Customer Details</h3>
+            <p><b>Customer ID:</b> <span id="customerId"></span></p>
+            <p><b>Name:</b> <span id="customerName"></span></p>
+            <p><b>Phone:</b> <span id="customerPhone"></span></p>
+            <p><b>Email:</b> <span id="customerEmail"></span></p>
+            <p><b>Address:</b> <span id="customerAddress"></span></p>
+        </div>
+
+        <div class="date-row">
+            <div>
+                <label for="fromDate">From Date</label>
+                <input type="date" id="fromDate">
+            </div>
+
+            <div>
+                <label for="toDate">To Date</label>
+                <input type="date" id="toDate">
+            </div>
+        </div>
+
+        <div class="buttons">
+            <button class="reset" onclick="resetFilters()">Reset</button>
+            <button class="search" onclick="searchInvoices()">⌕ Search</button>
+        </div>
+    </section>
+
+    <hr>
+
+    <section class="records">
+        <h2>Invoice Records</h2>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Invoice ID</th>
+                        <th>Customer</th>
+                        <th>Date</th>
+                        <th>Total</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody id="invoiceTable">
+                </tbody>
+            </table>
+        </div>
+
+        <p id="recordCount">Showing 0 invoice records</p>
+    </section>
+
+</main>
+
+<footer>
+    Unified Billing System | Administration Portal
+</footer>
+
+</body>
+</html>

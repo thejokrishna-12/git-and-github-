@@ -1,0 +1,165 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f1f4f9;
+}
+
+header {
+    background: #142b50;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    margin: 10px 0;
+    font-size: 28px;
+}
+
+.logo {
+    width: 180px;
+    height: 80px;
+    object-fit: contain;
+}
+
+footer {
+    background: #142b50;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+}
+
+main {
+    width: calc(100% - 40px);
+    max-width: 950px;
+    flex: 1;
+    margin: 30px auto;
+}
+
+h2 {
+    text-align: center;
+    color: #17365d;
+}
+
+.plan-form,
+.plan-list {
+    background: white;
+    padding: 25px;
+    margin-top: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+}
+
+h3 {
+    color: #17365d;
+    margin-top: 0;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+input[readonly],
+select:disabled {
+    background: #eeeeee;
+    cursor: not-allowed;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 22px;
+    background: #17365d;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #24558d;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th,
+td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background: #17365d;
+    color: white;
+}
+
+.action-btn {
+    width: auto;
+    margin: 3px;
+    padding: 8px 12px;
+}
+
+#message {
+    text-align: center;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+@media (max-width: 650px) {
+    .plan-list {
+        overflow-x: auto;
+    }
+
+    table {
+        min-width: 600px;
+    }
+}
+
+/* Highlight the automatically selected frequency while keeping it read-only. */
+#billingFrequency.frequency-selected:disabled {
+    background: #e8f0ff;
+    color: #142b50;
+    -webkit-text-fill-color: #142b50;
+    border: 2px solid #2563eb;
+    font-weight: bold;
+    opacity: 1;
+}
+
+/* Keep the saved frequency visible in the subscription table. */
+.frequency-badge {
+    display: inline-block;
+    padding: 5px 10px;
+    background: #e8f0ff;
+    color: #142b50;
+    border: 1px solid #93b4f5;
+    border-radius: 5px;
+    font-weight: bold;
+    white-space: nowrap;
+}

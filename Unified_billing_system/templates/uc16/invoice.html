@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>UBS - Invoice Management</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='invoice.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <img src="{{ url_for('static', filename='logo.png') }}" class="logo" alt="UBS Logo">
+        <h1>UNIFIED BILLING SYSTEM</h1>
+        <p>Administration Portal</p>
+    </header>
+
+    <main>
+
+        <h2>Invoice Management</h2>
+
+        <section class="invoice-form">
+
+            <h3>Create Customer Invoice</h3>
+
+            <form id="invoiceForm">
+
+                <div class="form-grid">
+
+                    <div>
+                        <label>Invoice Number</label>
+                        <input type="text" id="invoiceNumber"
+                               placeholder="Assigned when saved" readonly>
+                    </div>
+
+                    <div>
+                        <label>Invoice Date</label>
+                        <input type="date" id="invoiceDate" required>
+                    </div>
+
+                    <div>
+                        <label>Customer ID</label>
+
+                        <select id="customerId" required>
+                            <option value="">Select Customer</option>
+                            
+                            
+                            
+                        </select>
+                    </div>
+
+                    <div>
+                        <label>Customer Name</label>
+                        <input type="text" id="customerName" readonly>
+                    </div>
+
+                    <div>
+                        <label>Customer Status</label>
+                        <input type="text" id="customerStatus" readonly>
+                    </div>
+
+                    <div>
+                        <label>Billing Start Date</label>
+                        <input type="date" id="startDate" required>
+                    </div>
+
+                    <div>
+                        <label>Billing End Date</label>
+                        <input type="date" id="endDate" required>
+                    </div>
+
+                </div>
+
+                <h3>Invoice Line Items</h3>
+
+                <div class="table-container">
+
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>Item Name</th>
+                                <th>Quantity</th>
+                                <th>Unit Price (₹)</th>
+                                <th>Amount (₹)</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="itemTable">
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+                <button type="button" id="addItem" class="add-btn">
+                    + Add Item
+                </button>
+
+                <div class="total">
+                    <h3>Total Amount: ₹<span id="totalAmount">0.00</span></h3>
+                </div>
+
+                <div class="buttons">
+
+                    <button type="submit" class="generate-btn">
+                        Generate & Save Invoice
+                    </button>
+
+                    <button type="reset" class="reset-btn">
+                        Reset
+                    </button>
+
+                </div>
+
+                <p id="message" role="status" aria-live="polite"></p>
+
+            </form>
+
+        </section>
+
+        <section class="saved-invoices">
+
+            <h3>Saved Invoices</h3>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Invoice Number</th>
+                            <th>Customer ID</th>
+                            <th>Customer Name</th>
+                            <th>Billing Period</th>
+                            <th>Total Amount</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="invoiceList">
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <div id="invoiceDetails"></div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        Unified Billing System | Administration Portal
+    </footer>
+
+    <script src="{{ url_for('static', filename='invoice.js') }}"></script>
+
+</body>
+</html>

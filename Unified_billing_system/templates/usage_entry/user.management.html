@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UBS | Enter Usage</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="javascript.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <img src="logo.png" class="logo" alt="UBS Logo">
+        <h1>UNIFIED BILLING SYSTEM</h1>
+        <p>Administration Portal</p>
+    </header>
+
+    <nav>
+        <a href="../dashboard.html">Dashboard</a>
+        <a href="../sprint2.html">Customer Management</a>
+        <a href="user.management.html">Enter Usage</a>
+        <a href="saved.usage.html">Saved Usage</a>
+        <a href="../logout.html">Logout</a>
+    </nav>
+
+    <main class="cm">
+        <h2>Enter Customer Usage</h2>
+        <p class="muted">Fields marked * are required.</p>
+
+        <form id="usageform" class="panel">
+            <div class="fields">
+                <div>
+                    <label for="usage_id">Usage ID *</label>
+                    <input type="text" id="usage_id" placeholder="CUST1234"
+                        oninput="checkusage_id(); this.value = this.value.toUpperCase()" required>
+                    <p id="usage_idmessage"></p>
+                </div>
+                <div>
+                    <label for="customername">Customer *</label>
+                    <input type="text" id="customername" placeholder="Enter customer name"
+                        oninput="showcustomername()" required>
+                    <p id="result"></p>
+                </div>
+                <label>Product *
+                    <input type="text" id="product" placeholder="Product name" required>
+                </label>
+                <label>Quantity *
+                    <input type="number" id="quantity" placeholder="Quantity" min="1" required>
+                </label>
+                <label>Billing period from *
+                    <input type="date" id="fromDate" required>
+                </label>
+                <label>Billing period to *
+                    <input type="date" id="toDate" required>
+                </label>
+            </div>
+
+            <p id="message"></p>
+
+            <div class="actions">
+                <button type="submit">Save Usage</button>
+                <button type="reset" class="secondary">Reset</button>
+                <a class="btn secondary" href="saved.usage.html">View Saved Usage</a>
+            </div>
+        </form>
+    </main>
+
+    <footer>
+        Unified Billing System | Administration Portal
+    </footer>
+
+</body>
+</html>

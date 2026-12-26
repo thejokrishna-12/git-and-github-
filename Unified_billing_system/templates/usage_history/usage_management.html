@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Billing Portal - Usage Management</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="customer.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <img src="logo.png" class="logo" alt="UBS Logo">
+        <h1>UNIFIED BILLING SYSTEM</h1>
+        <p>Administration Portal</p>
+    </header>
+
+    <nav>
+        <a href="../dashboard.html">Dashboard</a>
+        <a href="../sprint2.html">Customer Management</a>
+        <a href="usage_management.html">Usage Management</a>
+        <a href="../logout.html">Logout</a>
+    </nav>
+
+    <div class="container">
+
+        <div class="header">
+
+            <div>
+                <h1>Usage Management</h1>
+                <p>
+                    View and verify prior usage records before billing
+                </p>
+            </div>
+
+            <div class="header-buttons">
+
+                <button class="outline-button" onclick="exportCSV()">
+                    ⇩ Export CSV
+                </button>
+
+                <button class="outline-button" onclick="syncRecords()">
+                    ⟳ Sync Records
+                </button>
+
+            </div>
+        </div>
+
+        <div class="warning">
+            🔒 <strong>Access Control Active:</strong>
+            Restricted customer records are hidden for unauthorized roles
+        </div>
+
+        <div class="filter-section">
+
+            <div class="filter-group">
+
+                <label for="customer">Customer</label>
+
+                <select id="customer">
+
+                    <option value="ALL">All Customers</option>
+
+                    <option value="CUST001">
+                        CUST001 - Vishnu
+                    </option>
+
+                    <option value="CUST002">
+                        CUST002 - Hemanth
+                    </option>
+
+                    <option value="CUST003">
+                        CUST003 - Dhanapal
+                    </option>
+
+                    <option value="CUST004">
+                        CUST004 - Charan
+                    </option>
+
+                    <option value="CUST005">
+                        CUST005 - Varun Kumar
+                    </option>
+
+                    <option value="CUST006">
+                        CUST006 - Dilli
+                    </option>
+
+                    <option value="CUST007">
+                        CUST007 - Srikar Vamsi
+                    </option>
+
+                </select>
+
+            </div>
+
+            <div class="filter-group">
+
+                <label for="period">Billing Period</label>
+
+                <select id="period">
+
+                    <option value="ALL">All Periods</option>
+
+                    <option value="Dec 2026">Dec 2026</option>
+
+                    <option value="Nov 2026">Nov 2026</option>
+
+                    <option value="Oct 2026">Oct 2026</option>
+
+                    <option value="Sep 2026">Sep 2026</option>
+
+                </select>
+
+            </div>
+
+            <button class="primary-button" onclick="filterRecords()">
+                Filter
+            </button>
+
+            <button class="reset-button" onclick="resetFilters()">
+                Reset
+            </button>
+
+        </div>
+
+        <div class="table-container">
+
+            <div class="table-heading">
+
+                <h3>Prior Usage Records</h3>
+
+                <span class="count" id="recordCount">
+                    0 Records
+                </span>
+
+            </div>
+
+            <div class="table-scroll">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Usage ID</th>
+                            <th>Customer</th>
+                            <th>Billing Period</th>
+                            <th>Units</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="usageTable">
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <div class="table-footer">
+
+                <span id="showingText">
+                    Showing 0 records
+                </span>
+
+                <button class="verify-btn" onclick="verifyRecords()">
+                    ✓ Verify for Billing
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="modal" id="detailsModal">
+
+        <div class="modal-content">
+
+            <h2>Usage Record Details</h2>
+
+            <div id="detailsContent"></div>
+
+            <button class="primary-button close-btn" onclick="closeModal()">
+                Close
+            </button>
+
+        </div>
+
+    </div>
+    
+    <div id="message"></div>
+
+    <footer>
+        Unified Billing System | Administration Portal
+    </footer>
+</body>
+</html>

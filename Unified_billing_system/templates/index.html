@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UBS | Login</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+<script src="validation.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <img src="logo.png" class="logo" alt="UBS Logo">
+
+        <h1 id="heading" onmouseover="changeColor()">
+            UNIFIED BILLING SYSTEM
+        </h1>
+
+        <p>Administration Portal</p>
+    </header>
+
+    <div class="container">
+
+        <h2>User Login</h2>
+
+        
+
+        <form action="dashboard.html" method="get"
+              onsubmit="return login()">
+
+            <label for="username">Username:</label>
+
+            <input type="text" id="username"
+                   placeholder="Enter username"
+                   oninput="showUsername()" required>
+
+            <p id="result"></p>
+
+            <label for="password">Password:</label>
+
+            <input type="password" id="password"
+                   placeholder="Enter password"
+                   oninput="checkPassword()" required>
+
+            <p id="passwordMessage"></p>
+
+            
+
+            <button type="submit">Login</button>
+
+        </form>
+
+        <a href="forgot_password.html" class="text-link">
+            Forgot Password?
+        </a>
+
+    </div>
+
+    <footer>
+        Unified Billing System | Administration Portal
+    </footer>
+ 
+
+</body>
+</html>

@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>UBS - Subscription Management</title>
+
+    <link rel="stylesheet" href="subsrcription.css">
+</head>
+
+<body>
+
+    <header>
+        <img src="assets/logo.png" class="logo" alt="UBS Logo">
+        <h1>UNIFIED BILLING SYSTEM</h1>
+        <p>Administration Portal</p>
+    </header>
+
+    <main>
+
+        <h2>Subscription Management</h2>
+
+        <section class="plan-form">
+
+            <h3>Create Subscription Plan</h3>
+
+            <form id="planForm">
+
+                <label for="planName">Plan Name</label>
+
+                <select id="planName" required>
+                    <option value="">Select Plan</option>
+                    <option value="Basic Plan">Basic Plan</option>
+                    <option value="Standard Plan">Standard Plan</option>
+                    <option value="Premium Plan">Premium Plan</option>
+                    <option value="Enterprise Plan">Enterprise Plan</option>
+                </select>
+
+                <label for="planPrice">Plan Price (₹)</label>
+                <input type="number" id="planPrice"
+                       placeholder="Automatic Price"
+                       readonly required>
+
+                <label for="billingFrequency">Billing Frequency</label>
+
+                <select id="billingFrequency" disabled required>
+                    <option value="">Select Frequency</option>
+                    <option value="Monthly">Monthly</option>
+                    <option value="Quarterly">Quarterly</option>
+                    <option value="Yearly">Yearly</option>
+                </select>
+
+                <button type="submit">Save Plan</button>
+
+            </form>
+
+            <p id="message"></p>
+
+        </section>
+
+        <section class="plan-list">
+
+            <h3>Subscription Plans</h3>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Plan Name</th>
+                        <th>Price</th>
+                        <th>Frequency</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="planTable">
+                </tbody>
+            </table>
+
+        </section>
+
+    </main>
+
+    <footer>
+        Unified Billing System | Administration Portal
+    </footer>
+
+    <script src="subscription.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>UBS | Usage Charge Calculator</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="javascript.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <img src="../logo.png" class="logo" alt="UBS Logo">
+        <h1>UNIFIED BILLING SYSTEM</h1>
+        <p>Administration Portal</p>
+    </header>
+
+    <nav>
+        <a href="../dashboard.html">Dashboard</a>
+        <a href="../sprint2.html">Customer Management</a>
+        <a href="index.html">Usage Charges</a>
+        <a href="../logout.html">Logout</a>
+    </nav>
+
+    <main class="cm charge">
+        <h2>Usage Charge Calculator</h2>
+        <p class="muted">Try the sample values or enter your own.</p>
+
+        <section class="panel">
+            <form onsubmit="event.preventDefault(); calculate();"
+                  oninput="clearResult()"
+                  novalidate>
+
+                <label for="customer">Customer ID</label>
+
+             <input
+    type="text"
+    id="customer"
+    maxlength="8"
+    placeholder="CUST1234"
+    oninput="checkCustomer()"
+    onfocus="if(this.value === '') this.value='CUST'; checkCustomer()"
+>
+
+<p id="customerMessage"></p>
+
+                <div class="numbers">
+                    <div>
+                        <label for="quantity">Usage Quantity</label>
+                        <input
+                            type="number"
+                            id="quantity"
+                            step="any"
+                            value="100"
+                            required
+                        >
+                    </div>
+
+                    <div>
+                        <label for="rate">Rate per unit (₹)</label>
+                        <input
+                            type="number"
+                            id="rate"
+                            step="any"
+                            value="5"
+                            required
+                        >
+                    </div>
+                </div>
+
+                <button type="submit">
+                    Calculate Charges
+                </button>
+
+            </form>
+
+            <div id="result" role="status" aria-live="polite">
+                Click Calculate Charges to see the total.
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        Unified Billing System | Administration Portal
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,214 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f0f4f8;
+    color: #222;
+}
+
+header {
+    background-color: #142d4e;
+    color: white;
+    padding: 20px 40px;
+    text-align: center;
+    
+}
+.logo{
+    width: 160px;
+    height: auto;
+    object-fit: contain;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 35px;
+}
+
+header p {
+    margin: 5px 0;
+    font-size: 16px;
+}
+
+main {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+h2 {
+    color: #142d4e;
+    font-size: 28px;
+}
+
+h3 {
+    color: #142d4e;
+}
+
+.invoice-form,
+.saved-invoices {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+label {
+    display: block;
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+input[readonly] {
+    background-color: #f1f5f9;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th {
+    background-color: #142d4e;
+    color: white;
+    padding: 14px;
+    text-align: left;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #dddddd;
+}
+
+td input {
+    min-width: 90px;
+}
+
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+.add-btn {
+    background-color: #2563eb;
+    margin-top: 20px;
+}
+
+.remove-btn {
+    background-color: #dc2626;
+}
+
+.generate-btn {
+    background-color: #15803d;
+}
+
+.reset-btn {
+    background-color: #64748b;
+}
+
+.view-btn {
+    background-color: #2563eb;
+}
+
+.total {
+    text-align: right;
+    margin-top: 25px;
+    padding: 15px;
+    background-color: #f0fdf4;
+    border-radius: 8px;
+}
+
+.total h3 {
+    color: #15803d;
+    font-size: 24px;
+    margin: 0;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+#message {
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+#invoiceDetails {
+    margin-top: 25px;
+    line-height: 1.8;
+}
+
+footer {
+    background-color: #142d4e;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+
+@media (max-width: 600px) {
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .invoice-form,
+    .saved-invoices {
+        padding: 15px;
+    }
+
+    .buttons {
+        flex-direction: column;
+    }
+}
+
+/* Header and footer matched to the main application */
+body { min-height: 100vh; display: flex; flex-direction: column; }
+main { flex: 1; width: 100%; }
+header { padding: 20px; }
+header, footer { background-color: #142b50; }
+header h1 { font-size: 28px; margin: 10px 0; }
+.logo { width: 180px; max-width: 100%; height: 80px; object-fit: contain; }
+footer { padding: 15px; font-size: 14px; }
